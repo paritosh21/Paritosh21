@@ -1,4 +1,12 @@
-## Hi there 👋
+# Hi, I'm Paritosh 👋
+
+Aspiring developer learning Python and AI 🚀
+
+- Learning Python and building projects with AI APIs
+- Heading to **ImpactHack 2027** in Bristol
+- Interested in AI, data science and building things that help people
+
+📫 Reach me at: paritosh1.madduru@gmail.com 
 
 <!--
 **paritosh21/Paritosh21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
